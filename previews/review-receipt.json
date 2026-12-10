@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.012600000016391277,
+      0.03310000151395798,
+      0.05209999904036522
+    ],
+    "bounds_min": [
+      -0.012600000016391277,
+      0.0,
+      -0.02160000056028366
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.11942123621702194,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.01655000075697899,
+      0.015249999240040779
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 1,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.11942123621702194,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 8736,
+    "vertex_count": 4446,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 141440,
+    "path": "\\\\?\\C:\\github\\eco-intent\\caedicia-simplex\\dist\\caedicia-simplex.10d",
+    "sha256": "1a1e33e399959e650a56f9909f8a0c829fcee26cc0b4c5fde26f492c1ba3939f"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 134946,
+      "camera_distance_applied": 0.11942123621702194,
+      "camera_distance_requested": 0.11942123621702194,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.01655000075697899,
+        0.015249999240040779
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "3c27b7cf78e0a1f8457b825e9ce796a166c558d095f2a6ddc10c7ea196e42d77",
+      "width": 2048
+    },
+    {
+      "bytes": 136185,
+      "camera_distance_applied": 0.11942123621702194,
+      "camera_distance_requested": 0.11942123621702194,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.01655000075697899,
+        0.015249999240040779
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "6532e7f82eba6b5c242749561021b237e56f6c9e4899bc6cbea76b4d3b770dd3",
+      "width": 2048
+    },
+    {
+      "bytes": 130414,
+      "camera_distance_applied": 0.11942123621702194,
+      "camera_distance_requested": 0.11942123621702194,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.01655000075697899,
+        0.015249999240040779
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "80e36321b35a8502994d94a0073a08db96bed922f7d82ce1da0d4cbc189e401e",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-18",
+  "slug": "caedicia-simplex",
+  "inspected_by_generator": false
+}

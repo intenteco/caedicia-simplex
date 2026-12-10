@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/caedicia-simplex> a eco:ArthropodSpecimen ;
+    dct:title "Caedicia simplex (Garden Katydid)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/caedicia-simplex#taxon> .
